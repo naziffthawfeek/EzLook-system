@@ -1,0 +1,14 @@
+{
+  "brand": {
+    "name": "EzLook",
+    "tagline": "Smart Retail Management Platform",
+    "endorsement": "BEONZ Technologies හි නිෂ්පාදනයකි"
+  },
+  "common": {
+    "language": "භාෂාව",
+    "status": "පද්ධති තත්ත්වය",
+    "configured": "සම්බන්ධිතයි",
+    "pendingSetup": "Supabase පරිසර සැකසුම අපේක්ෂිතයි",
+    "phaseNotice": "මූලික පද්ධතිය සූදානම්ය. දත්ත ගබඩාව, සත්‍යාපනය සහ ව්‍යාපාරික මොඩියුල අදියරෙන් අදියර ගොඩනගමින් පවතී."
+  }
+}

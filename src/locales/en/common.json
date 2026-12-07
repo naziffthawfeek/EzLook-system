@@ -1,0 +1,14 @@
+{
+  "brand": {
+    "name": "EzLook",
+    "tagline": "Smart Retail Management Platform",
+    "endorsement": "A product of BEONZ Technologies"
+  },
+  "common": {
+    "language": "Language",
+    "status": "System Status",
+    "configured": "Connected",
+    "pendingSetup": "Awaiting Supabase Environment Configuration",
+    "phaseNotice": "Foundation ready. Database schema, authentication, and retail modules are in active phased rollout."
+  }
+}
